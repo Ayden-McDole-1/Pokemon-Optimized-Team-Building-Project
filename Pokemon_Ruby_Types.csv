@@ -1,0 +1,206 @@
+Pokemon,Type1,Type2,Total
+Treecko,Grass, ,310
+Grovyle,Grass, ,405
+Sceptile,Grass, ,530
+Torchic,Fire, ,310
+Combusken,Fire,Fighting,405
+Blaziken,Fire,Fighting,530
+Mudkip,Water, ,310
+Marshtomp,Water,Ground,405
+Swampert,Water,Ground,535
+Poochyena,Dark, ,220
+Mightyena,Dark, ,420
+Zigzagoon,Normal, ,240
+Linoone,Normal, ,420
+Wurmple,Bug, ,195
+Silcoon,Bug, ,205
+Beautifly,Bug,Flying,395
+Cascoon,Bug, ,205
+Dustox,Bug,Poison,385
+Lotad,Water,Grass,220
+Lombre,Water,Grass,340
+Ludicolo,Water,Grass,480
+Seedot,Grass, ,220
+Nuzleaf,Grass,Dark,340
+Shiftry,Grass,Dark,480
+Taillow,Normal,Flying,270
+Swellow,Normal,Flying,455
+Wingull,Water,Flying,270
+Pelipper,Water,Flying,440
+Ralts,Psychic,,198
+Kirlia,Psychic,,278
+Gardevoir,Psychic,,518
+Surskit,Bug,Water,269
+Masquerain,Bug,Flying,454
+Shroomish,Grass, ,295
+Breloom,Grass,Fighting,460
+Slakoth,Normal, ,280
+Vigoroth,Normal, ,440
+Slaking,Normal, ,670
+Nincada,Bug,Ground,266
+Ninjask,Bug,Flying,456
+Shedinja,Bug,Ghost,236
+Whismur,Normal, ,240
+Loudred,Normal, ,360
+Exploud,Normal, ,490
+Makuhita,Fighting, ,237
+Hariyama,Fighting, ,474
+Azurill,Normal,,190
+Nosepass,Rock, ,375
+Skitty,Normal, ,260
+Delcatty,Normal, ,400
+Sableye,Dark,Ghost,380
+Mawile,Steel,,380
+Aron,Steel,Rock,330
+Lairon,Steel,Rock,430
+Aggron,Steel,Rock,530
+Meditite,Fighting,Psychic,280
+Medicham,Fighting,Psychic,410
+Electrike,Electric, ,295
+Manectric,Electric, ,475
+Plusle,Electric, ,405
+Minun,Electric, ,405
+Volbeat,Bug, ,430
+Illumise,Bug, ,430
+Roselia,Grass,Poison,400
+Gulpin,Poison, ,302
+Swalot,Poison, ,467
+Carvanha,Water,Dark,305
+Sharpedo,Water,Dark,460
+Wailmer,Water, ,400
+Wailord,Water, ,500
+Numel,Fire,Ground,305
+Camerupt,Fire,Ground,460
+Torkoal,Fire, ,470
+Spoink,Psychic, ,330
+Grumpig,Psychic, ,470
+Spinda,Normal, ,360
+Trapinch,Ground, ,290
+Vibrava,Ground,Dragon,340
+Flygon,Ground,Dragon,520
+Cacnea,Grass, ,335
+Cacturne,Grass,Dark,475
+Swablu,Normal,Flying,310
+Altaria,Dragon,Flying,490
+Zangoose,Normal, ,458
+Seviper,Poison, ,458
+Lunatone,Rock,Psychic,460
+Solrock,Rock,Psychic,460
+Barboach,Water,Ground,288
+Whiscash,Water,Ground,468
+Corphish,Water, ,308
+Crawdaunt,Water,Dark,468
+Baltoy,Ground,Psychic,300
+Claydol,Ground,Psychic,500
+Lileep,Rock,Grass,355
+Cradily,Rock,Grass,495
+Anorith,Rock,Bug,355
+Armaldo,Rock,Bug,495
+Feebas,Water, ,200
+Milotic,Water, ,540
+Castform_Normal,Normal, ,420
+Castform_Fire,Fire, ,420
+Castform_Water,Water, ,420
+Castform_Ice,Ice, ,420
+Kecleon,Normal, ,440
+Shuppet,Ghost, ,295
+Banette,Ghost, ,455
+Duskull,Ghost, ,295
+Dusclops,Ghost, ,455
+Tropius,Grass,Flying,460
+Chimecho,Psychic, ,455
+Absol,Dark, ,465
+Wynaut,Psychic, ,260
+Snorunt,Ice, ,300
+Glalie,Ice, ,480
+Spheal,Ice,Water,290
+Sealeo,Ice,Water,410
+Walrein,Ice,Water,530
+Clamperl,Water, ,345
+Huntail,Water, ,485
+Gorebyss,Water, ,485
+Relicanth,Water,Rock,485
+Luvdisc,Water, ,330
+Bagon,Dragon, ,300
+Shelgon,Dragon, ,420
+Salamence,Dragon,Flying,600
+Beldum,Steel,Psychic,300
+Metang,Steel,Psychic,420
+Metagross,Steel,Psychic,600
+Regirock,Rock, ,580
+Regice,Ice, ,580
+Registeel,Steel, ,580
+Latias,Dragon,Psychic,600
+Latios,Dragon,Psychic,600
+Kyogre,Water, ,670
+Groudon,Ground, ,670
+Rayquaza,Dragon,Flying,680
+Jirachi,Steel,Psychic,600
+Deoxys_Normal,Psychic, ,600
+Deoxys_Attack,Psychic, ,600
+Deoxys_Defense,Psychic, ,600
+Deoxys_Speed,Psychic, ,600
+Abra,Psychic, ,310
+Kadabra,Psychic, ,400
+Alakazam,Psychic, ,500
+Magikarp,Water, ,200
+Gyarados,Water,Flying,540
+Geodude,Rock,Ground,300
+Graveler,Rock,Ground,390
+Golem,Rock,Ground,495
+Zubat,Poison,Flying,245
+Golbat,Poison,Flying,455
+Crobat,Poison,Flying,535
+Machop,Fighting, ,305
+Machoke,Fighting, ,405
+Machamp,Fighting, ,505
+Magnemite,Electric,Steel,325
+Magneton,Electric,Steel,465
+Voltorb,Electric, ,330
+Electrode,Electric, ,490
+Oddish,Grass,Poison,320
+Gloom,Grass,Poison,395
+Vileplume,Grass,Poison,490
+Grimer,Poison, ,325
+Muk,Poison, ,500
+Koffing,Poison, ,340
+Weezing,Poison, ,490
+Sandshrew,Ground, ,300
+Sandslash,Ground, ,450
+Igglybuff,Normal,,210
+Jigglypuff,Normal,,270
+Wigglytuff,Normal,,435
+Staryu,Water, ,340
+Starmie,Water,Psychic,520
+Vulpix,Fire, ,299
+Ninetales,Fire, ,505
+Pichu,Electric, ,205
+Pikachu,Electric, ,320
+Raichu,Electric, ,485
+Psyduck,Water, ,320
+Golduck,Water, ,500
+Wobbuffet,Psychic, ,405
+Natu,Psychic,Flying,320
+Xatu,Psychic,Flying,470
+Girafarig,Normal,Psychic,455
+Phanpy,Ground, ,330
+Donphan,Ground, ,500
+Pinsir,Bug, ,500
+Heracross,Bug,Fighting,500
+Rhyhorn,Ground,Rock,345
+Rhydon,Ground,Rock,485
+Chinchou,Water,Electric,330
+Lanturn,Water,Electric,460
+Horsea,Water, ,295
+Seadra,Water, ,440
+Kingdra,Water,Dragon,540
+Marill,Water,,250
+Azumarill,Water,,420
+Tentacool,Water,Poison,335
+Tentacruel,Water,Poison,515
+Doduo,Normal,Flying,310
+Dodrio,Normal,Flying,470
+Slugma,Fire, ,250
+Magcargo,Fire,Rock,430
+Goldeen,Water, ,320
+Seaking,Water, ,450
